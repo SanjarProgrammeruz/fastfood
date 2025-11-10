@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Filiallar Paneli</title>
+  <link rel="stylesheet" href="filiallar.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <aside class="sidebar">
+      <div class="brand">
+        <img src="2d693fe57e031162571d409fd768a6460b131b3b.png" alt="logo">
+        <h2>Fast Food</h2>
+        <p>Online mahsulot sotuvi</p>
+      </div>
+
+      <ul class="menu">
+        <li onclick="buyurt()">Buyurtmalar</li>
+        <li onclick="maxsulotlar()">Mahsulotlar</li>
+        <li onclick="kategoriyalar()">Kategoriyalar</li>
+        <li class="active" onclick="filial()">Filiallar</li>
+        <li onclick="mijozz()">Mijozlar</li>
+        <li>Xisobot</li>
+        <li>Katalog</li>
+      </ul>
+
+      <button class="logout">Chiqish</button>
+    </aside>
+
+    <main class="main">
+
+      <div class="header">
+        <button class="add-btn" id="addFilialBtn">+ Yangi filial qo‘shish</button>
+        <input type="text" id="searchFilial" placeholder="Filialni qidir...">
+      </div>
+
+      <div class="filial-list" id="filialList">
+
+      </div>
+
+    </main>
+  </div>
+
+  <div class="filial-modal" id="filialModal">
+    <h3>Yangi filial qo‘shish</h3>
+    <input type="text" id="filialName" placeholder="Filial nomi">
+    <input type="text" id="filialManager" placeholder="Mas’ul shaxs">
+    <input type="text" id="filialAddress" placeholder="Manzil">
+    <textarea id="filialDesc" placeholder="Filial tavsifi"></textarea>
+
+    <div class="modal-actions">
+      <button class="save-btn" id="saveFilial">Saqlash</button>
+      <button class="close-btn" id="closeFilial">Bekor qilish</button>
+    </div>
+  </div>
+
+  <script src="filiallar.js"></script>
+</body>
+</html>

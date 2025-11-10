@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mijozlar Paneli</title>
+  <link rel="stylesheet" href="mijozlar.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="brand">
+      <img src="2d693fe57e031162571d409fd768a6460b131b3b.png" alt="logo">
+      <h2>Fast Food</h2>
+      <p>Online mahsulot sotuvi</p>
+    </div>
+
+    <ul class="menu">
+      <li onclick="buyurt()">Buyurtmalar</li>
+      <li onclick="maxsulotlar()">Mahsulotlar</li>
+      <li onclick="kategoriya()">Kategoriyalar</li>
+      <li onclick="filial()">Filiallar</li>
+      <li class="active">Mijozlar</li>
+      <li>Xisobot</li>
+      <li>Katalog</li>
+    </ul>
+
+    <button class="logout">Chiqish</button>
+  </aside>
+
+  <!-- ASOSIY QISM -->
+  <main class="main">
+
+    <!-- HEADER -->
+    <div class="header">
+      <button class="add-btn" id="addClientBtn">+ Yangi mijoz</button>
+      <input type="text" id="searchClient" placeholder="Mijozni qidir...">
+    </div>
+
+    <!-- MIJOZLAR RO‘YXATI -->
+    <div class="client-list" id="clientList"></div>
+
+  </main>
+</div>
+
+<!-- MODAL -->
+<div class="client-modal" id="clientModal">
+  <div class="modal-content">
+    <h3>Yangi mijoz qo‘shish</h3>
+    <input type="text" id="clientName" placeholder="Mijoz ismi">
+    <input type="text" id="clientPhone" placeholder="Telefon raqami">
+    <select id="clientStatus">
+      <option value="Qabul qilingan">✅ Qabul qilingan</option>
+      <option value="Bloklangan">❌ Bloklangan</option>
+    </select>
+    <div class="modal-actions">
+      <button class="save-btn" id="saveClient">Saqlash</button>
+      <button class="close-btn" id="closeClient">Bekor qilish</button>
+    </div>
+  </div>
+</div>
+
+<script src="mijozlar.js"></script>
+</body>
+</html>

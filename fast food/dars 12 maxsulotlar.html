@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mahsulotlar Paneli</title>
+  <link rel="stylesheet" href="maxsulotlar .css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="brand">
+        <img src="2d693fe57e031162571d409fd768a6460b131b3b.png" alt="logo">
+        <h2>Fast Food</h2>
+        <p>Online mahsulot sotuvi</p>
+      </div>
+
+      <ul class="menu">
+        <li onclick="buyurt()">Buyurtmalar</li>
+        <li class="active">Mahsulotlar</li>
+        <li onclick="Kategoriyalar()">Kategoriyalar</li>
+         <li onclick="filial()">Filiallar</li>
+
+        <li onclick="mijozz()">Mijozlar</li>
+
+        <li>Xisobot</li>
+        <li>Katalog</li>
+      </ul>
+
+      <button class="logout">Chiqish</button>
+    </aside>
+
+    <!-- ASOSIY QISM -->
+    <main class="main">
+
+      <!-- HEADER: Yangi mahsulot + qidiruv + filtr -->
+      <div class="header">
+        <button class="add-btn" id="addProductBtn">+ Yangi mahsulot</button>
+
+        <input type="text" id="searchInput" placeholder="Mahsulotni qidir...">
+
+        <select id="categoryFilter">
+          <option value="all">Barchasi</option>
+          <option value="pizza">Pizza</option>
+          <option value="burger">Burger</option>
+          <option value="drink">Ichimlik</option>
+        </select>
+      </div>
+
+      <!-- MAHSULOTLAR RO‘YXATI -->
+      <div class="product-list" id="productList">
+        <!-- Mahsulot kartalari JS orqali dinamik qo‘shiladi -->
+      </div>
+
+    </main>
+
+  </div>
+
+<div class="product-modal" id="productModal">
+  <h3>Yangi mahsulot qo‘shish</h3>
+  <input type="text" id="productName" placeholder="Mahsulot nomi">
+  <input type="number" id="productPrice" placeholder="Narxi (UZS)">
+  <select id="productCategory">
+    <option value="pizza">Pizza</option>
+    <option value="burger">Burger</option>
+    <option value="drink">Ichimlik</option>
+  </select>
+  <textarea id="productDescription" placeholder="Mahsulot tavsifi"></textarea>
+
+  <!-- Rasm qo‘shish -->
+  <label for="productImage">Mahsulot rasmi:</label>
+  <input type="file" id="productImage" accept="image/*">
+
+  <div class="modal-actions">
+    <button class="save-btn" id="saveProduct">Saqlash</button>
+    <button class="close-btn" id="closeProduct">Bekor qilish</button>
+  </div>
+</div>
+
+
+  <script src="mahsulotlar.js"></script>
+</body>
+</html>
